@@ -1,3 +1,3 @@
-## A. Experimentation
+### A. Experimentation
 
-## B. Priorities
+### B. Priorities
