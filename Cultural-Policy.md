@@ -1,5 +1,5 @@
-## A. Core Values
+### A. Core Values
 
-## B. Motivation
+### B. Motivation
 
-## C. Summary
+### C. Summary
