@@ -1,3 +1,3 @@
-### Core Items
+### A. Core Items
 
-### Board
+### B. Board
