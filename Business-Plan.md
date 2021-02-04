@@ -1,4 +1,5 @@
-## A. SwipeCar
+## A. Company Name
+SwipeCar
 
 ## B. Long-Term Vision Statement
 
