@@ -1,12 +1,12 @@
-## A. Company Name
+### A. Company Name
 SwipeCar
 
-## B. Long-Term Vision Statement
+### B. Long-Term Vision Statement
 
-## C. External Opportunities that exits
+### C. External Opportunities that exits
 
-## D. Teams
+### D. Teams
 
-## E. Strategy
+### E. Strategy
 
-## F. Slogan
+### F. Slogan
